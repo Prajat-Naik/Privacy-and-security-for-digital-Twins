@@ -1,0 +1,12 @@
+# Build and dist files
+Source Code/build/
+Source Code/dist/
+Source Code/glassfish-domains/
+
+# IDE private configurations
+Source Code/nbproject/private/
+
+# System / OS files
+.DS_Store
+Thumbs.db
+__MACOSX/
